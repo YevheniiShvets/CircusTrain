@@ -1,0 +1,14 @@
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\bin\Debug\net10.0\CircusTrainRestored.exe
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\bin\Debug\net10.0\CircusTrainRestored.deps.json
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\bin\Debug\net10.0\CircusTrainRestored.runtimeconfig.json
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\bin\Debug\net10.0\CircusTrainRestored.dll
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\bin\Debug\net10.0\CircusTrainRestored.pdb
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.AssemblyInfoInputs.cache
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.AssemblyInfo.cs
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.csproj.CoreCompileInputs.cache
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.dll
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\refint\CircusTrainRestored.dll
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.pdb
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\CircusTrainRestored.genruntimeconfig.cache
+D:\DevApps\CircusTrainRestored\CircusTrainRestored\obj\Debug\net10.0\ref\CircusTrainRestored.dll
